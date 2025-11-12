@@ -1,0 +1,40 @@
+.haciendo {
+    font-family: Arial, sans-serif;
+    font-size: 1.8rem;
+    color: #444;
+    text-align: center;
+    margin: 20px auto;
+    padding: 10px 15px;
+}
+
+body {
+    background-color: #f0f0f0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+.mi-super-boton {
+    padding: 15px 25px;
+    font-size: 1.5rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+}
+
+.mi-super-boton:hover {
+    background-color: #0056b3;
+}
+
+.mi-super-boton:active {
+    background-color: #004085;
+    transform: translate(-50%, -50%) scale(0.98);
+}
