@@ -12,29 +12,27 @@ body {
     margin: 0;
     display: flex;
     justify-content: center;
-    align-items: flex-start;
+    align-items: center; 
     min-height: 100vh;
+    flex-direction: column; 
 }
+
 .mi-super-boton {
-    padding: 15px 25px;
+    padding: 0; /* Ajustado para imagen */
     font-size: 1.5rem;
-    background-color: #007bff;
+    background-color: transparent; 
     color: white;
     border: none;
     border-radius: 8px;
     cursor: pointer;
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    margin-bottom: 20px;
     z-index: 1000;
 }
 
 .mi-super-boton:hover {
-    background-color: #0056b3;
+    opacity: 0.9;
 }
 
 .mi-super-boton:active {
-    background-color: #004085;
-    transform: translate(-50%, -50%) scale(0.98);
+    transform: scale(0.98);
 }
